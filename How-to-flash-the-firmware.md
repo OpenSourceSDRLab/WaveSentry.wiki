@@ -13,7 +13,7 @@ As shown in the above figure, the settings have been completed and we are waitin
  (The serial port corresponding to each computer is different, so according to the device manager, select the serial port number of the device).
 
 ## Step 3: 
-Connect the Wavecenter product to your computer, hold down the "Flash" button without releasing it, and then press the "RESET" button one time;
+Connect the WaveSentry Pro to your computer, hold down the "Flash" button without releasing it, and then press the "RESET" button one time;
 At this point, the device enters into the DFU mode.
 
 Click the "START" button with the mouse to start flashing the firmware.
