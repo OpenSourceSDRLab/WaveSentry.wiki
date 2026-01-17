@@ -21,6 +21,12 @@
 
 
 # build single bin and flash with esptool.py
+<img width="167" height="219" alt="image" src="https://github.com/user-attachments/assets/f180f61e-2c26-4dac-bed7-b4ea60e7275f" />
 
-<img width="415" height="174" alt="image" src="https://github.com/user-attachments/assets/2879b4b8-c54a-48f8-b1ab-832e2541e042" />
+* you can also generate single firmware bin.
+* Follow the steps shown in the image above.
+* use python esptool or web flash tool flash the firmware.
+* web flash tool you can visit the web [[text](url)](https://bruce.computer/flasher)
+
+
 
