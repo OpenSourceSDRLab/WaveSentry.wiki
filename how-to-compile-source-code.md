@@ -26,7 +26,7 @@
 * you can also generate single firmware bin.
 * Follow the steps shown in the image above.
 * use python esptool or web flash tool flash the firmware.
-* web flash tool you can visit the web [[text](url)](https://bruce.computer/flasher)
+* web flash tool you can visit the web [text](https://bruce.computer/flasher)
 
 
 
