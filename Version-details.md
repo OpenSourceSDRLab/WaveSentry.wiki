@@ -1,3 +1,4 @@
-# version
-## V2.3.2 add thermal
-## V2.3.3 add bluetooth list
+- firmware Versions
+  - [V2.3.2](link1)
+  - [V2.3.3](link2)
+  - [V2.3.4](todo)
