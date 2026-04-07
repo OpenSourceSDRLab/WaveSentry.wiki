@@ -1,4 +1,4 @@
 - firmware Versions
-  - [V2.3.2](https://github.com/OpenSourceSDRLab/WaveSentry/wiki/V2.3.2%E2%80%90thermal)
+  - [V2.3.2](V2.3.2-thermal)
   - [V2.3.3](link2)
   - [V2.3.4](todo)
