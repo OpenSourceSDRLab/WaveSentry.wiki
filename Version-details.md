@@ -4,4 +4,4 @@
   
   - [V2.3.3](V2.3.3-bts-detect)
     add bluetooth detect bts function(also detect airtag!)
-  - [V2.3.4](todo)
+  - [V2.3.4](V2.3.4-ap-focus)
